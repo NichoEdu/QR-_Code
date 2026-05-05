@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.div{
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.div img{
+    width: 100%;
+    border-radius: 10px;
+}
+.div h1{
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+.div p{
+    font-size: 0.9rem;
+    color: hsl(220, 15%, 55%);
+}
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+footer {
+    position: absolute;
+    bottom: 10px;
+}
